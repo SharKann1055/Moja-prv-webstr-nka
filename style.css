@@ -111,3 +111,9 @@ transition: transform 0.3s ease;
 .dark-mode header {
     background-color: #000;
 }
+
+form button {
+    background: #333;
+    color: white;
+    padding: 12px 20px;
+}
