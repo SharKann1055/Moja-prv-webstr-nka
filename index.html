@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moja prvá stránka</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="#domov">Domov</a>
+        <a href="#omne">O mne</a>
+<a href="#projekty">Projekty</a>
+        <a href="#kontakt">Kontakt</a>
+    </nav>
+
+    <header id="domov">
+        <h1>Ahoj, ja som Miloš Mrozek</h1>
+        <p>Začínajúci web developer</p>
+        <button id="colorBtn">Zmeň farbu</button>
+<button id="themeBtn">Dark mode</button>
+    </header>
+
+    <section id="omne">
+        <h2>O mne</h2>
+        <p>Mám rád technológie a tvorbu webstránok.</p>
+    </section>
+
+<section id="projekty">
+    <h2>Moje projekty</h2>
+
+    <div class="projects-container">
+        <div class="card">
+            <h3>Osobná stránka</h3>
+<p>Môj prvý responzívny web.</p>
+        </div>
+
+        <div class="card">
+            <h3>TODO App</h3>
+<p>Aplikácia na zapisovanie úloh.</p>
+        </div>
+
+        <div class="card">
+            <h3>Budúce portfolio</h3>
+<p>Miesto pre moje projekty.</p>
+        </div>
+    </div>
+</section>
+
+    <section id="kontakt">
+        <h2>Kontaktuj ma</h2>
+
+        <form>
+            <input type="text" placeholder="Tvoje meno"><br><br>
+            <input type="email" placeholder="Tvoj email"><br><br>
+            <textarea placeholder="Tvoja správa"></textarea><br><br>
+            <button type="submit">Odoslať</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Kontakt: mojemail@example.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
